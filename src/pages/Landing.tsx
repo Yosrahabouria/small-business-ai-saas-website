@@ -48,7 +48,7 @@ export function Landing() {
       </a>
       <Navbar />
       <main id="main" tabIndex={-1} className="outline-none">
-        <ErrorBoundary title="This section failed to render">
+     { /*  <ErrorBoundary title="This section failed to render">
           <Hero />
           <Features />
           <Solutions />
@@ -60,6 +60,7 @@ export function Landing() {
           <About />
           <CtaBand />
         </ErrorBoundary>
+    */}
       </main>
       <Footer />
     </div>
