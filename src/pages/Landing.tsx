@@ -61,6 +61,43 @@ export function Landing() {
           <CtaBand />
         </ErrorBoundary>
     */}
+    <section className="min-h-[75vh] flex items-center justify-center px-6 py-24 bg-gradient-to-br from-white via-slate-50 to-blue-50">
+    <div className="max-w-4xl mx-auto text-center space-y-8">
+
+      <span className="inline-flex items-center rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-medium text-blue-700">
+        ✨ Your AI-powered business toolkit
+      </span>
+
+      <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-slate-900">
+        Grow Your Business.
+        <span className="block text-blue-600 mt-2">
+          Work Smarter with AI.
+        </span>
+      </h1>
+
+      <p className="max-w-2xl mx-auto text-lg md:text-xl leading-relaxed text-slate-600">
+        Discover smarter ways to market your business, create engaging
+        content, support customers, automate workflows, and build your
+        brand — all in one place.
+      </p>
+
+      <div className="flex flex-wrap justify-center gap-3">
+        {["AI Marketing", "Content Creation", "Customer Support", "Automation"].map((item) => (
+          <span
+            key={item}
+            className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-700 shadow-sm"
+          >
+            {item}
+          </span>
+        ))}
+      </div>
+
+      <p className="text-xs text-slate-400">
+        Tools and features vary by subscription plan.
+      </p>
+
+    </div>
+  </section>
       </main>
       <Footer />
     </div>
