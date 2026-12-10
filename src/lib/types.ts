@@ -1,0 +1,1 @@
+export type PlanId="starter"|"professional"|"business"; export type BillingCycle="monthly"|"yearly"; export interface Generation{id:string;toolId:string;title:string;inputs:Record<string,string>;output:string;source:"ai"|"offline-template";createdAt:string;sample?:boolean;}
