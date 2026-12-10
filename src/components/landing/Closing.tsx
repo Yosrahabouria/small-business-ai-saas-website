@@ -1,5 +1,4 @@
 import { ArrowRight, Mail, ShieldCheck, Sparkles, Users, Zap } from "lucide-react";
-import abstractNavy from "@/assets/abstract-navy.jpg";
 import { Logo } from "@/components/ui/Logo";
 import { Button, Container, SectionHeading } from "@/components/ui/primitives";
 import { Reveal } from "@/components/ui/Reveal";
@@ -43,13 +42,14 @@ export function About() {
 
         <Reveal delay={100} className="lg:col-span-6">
           <div className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-float">
-            <img
-              src={abstractNavy}
-              alt=""
-              className="h-72 w-full object-cover sm:h-96"
-              loading="lazy"
-              decoding="async"
-            />
+            <div
+              className="relative h-72 w-full overflow-hidden bg-linear-to-br from-[#07172d] via-[#17365c] to-[#315b83] sm:h-96"
+              aria-hidden="true"
+            >
+              <div className="absolute -right-12 -top-16 h-64 w-64 rounded-full bg-brand-400/25 blur-3xl" />
+              <div className="absolute -bottom-20 -left-10 h-72 w-72 rounded-full bg-blue-300/20 blur-3xl" />
+              <div className="absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.16)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.16)_1px,transparent_1px)] [background-size:36px_36px]" />
+            </div>
             <div className="absolute inset-0 bg-linear-to-t from-navy-950/85 via-navy-950/20 to-transparent" aria-hidden />
             <div className="absolute inset-x-0 bottom-0 p-6">
               <ul className="grid gap-3 sm:grid-cols-3">
